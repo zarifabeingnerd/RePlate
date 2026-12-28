@@ -35,4 +35,11 @@ return [
         ],
     ],
 
+    // SMS notifications for low-connectivity users. 'log' writes messages to
+    // the application log; plug a real provider into AppServiceProvider.
+    'sms' => [
+        'driver' => env('SMS_DRIVER', 'log'),
+        'log_channel' => env('SMS_LOG_CHANNEL', 'stack'),
+    ],
+
 ];
